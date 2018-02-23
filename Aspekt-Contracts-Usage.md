@@ -1,4 +1,3 @@
-# Aspekt Contracts
 
 ## Overview
 Aspekt Contracts is a light-weight contracts library, built on the Aspekt Foundation. Allowing for method contracts and invariants to be described by attributes. This removes the noisy null checks and entry/exit validation that can cloud the codes real intent and make readability harder.

@@ -4,4 +4,4 @@
 
 # Usage 
 
-[Aspekt Contracts Usage](https://github.com/mvpete/aspekt/wiki/Aspekt-Contracts)
+[Aspekt Contracts Usage](https://github.com/mvpete/aspekt/wiki/Aspekt-Contracts-Usage)

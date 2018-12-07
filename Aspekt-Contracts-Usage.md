@@ -6,7 +6,8 @@ ASPeKT Contracts is a light-weight contracts library, built on the ASPeKT Founda
 ASPeKT Contract usage is quite straightforward, simply dress methods with the RequiresArgument or Invariant attribute and let the ASPeKT Foundation take care of the rest.
 
 ```csharp
-    [Invariant(nameof(Foo.NeverNull), Contract.NotNull)]
+    [FieldInvariant("myInt", Contract.Comparison.NotEqualTo, 5)]
+    [PropertyInvariant(nameof(MyProperty), Contract.Constraint.NotNull)]
     class Foo
     {
         [RequiresArgument("value", typeof(int), Contract.Comparison.GreaterThan, 5)]
@@ -25,7 +26,8 @@ ASPeKT Contract usage is quite straightforward, simply dress methods with the Re
         {
         }
 
-        public string NeverNull { get; set; }
+        int myInt = 0;
+        public string MyProperty { get; set; } = "NotNull";
     }
 ```
 

@@ -21,7 +21,7 @@ ASPeKT Contract usage is quite straightforward, simply dress methods with the Re
             return 3;
         }
 
-        [NotNull(nameof(argument))]
+        [NotNull("argument")]
         void Close(string argument)
         {
         }

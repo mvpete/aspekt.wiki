@@ -1,9 +1,10 @@
 
 ## Overview
-Aspekt Contracts is a light-weight contracts library, built on the Aspekt Foundation. Allowing for method contracts and invariants to be described by attributes. This removes the noisy null checks and entry/exit validation that can cloud the codes real intent and make readability harder.
+ASPeKT Contracts is a light-weight contracts library, built on the ASPeKT Foundation. Allowing for method contracts and invariants to be described by attributes. This removes the noisy null checks and entry/exit validation that can cloud the codes real intent and make readability harder.
 
 ## Usage
-Aspekt Contract usage is quite straightforward, simply dress methods with the RequiresArgument or Invariant attribute and let the Aspekt Foundation take care of the rest.
+ASPeKT Contract usage is quite straightforward, simply dress methods with the RequiresArgument or Invariant attribute and let the ASPeKT Foundation take care of the rest.
+
 ```csharp
     [Invariant(nameof(Foo.NeverNull), Contract.NotNull)]
     class Foo

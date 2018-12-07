@@ -5,6 +5,7 @@ Aspekt Contracts is a light-weight contracts library, built on the Aspekt Founda
 ## Usage
 Aspekt Contract usage is quite straightforward, simply dress methods with the RequiresArgument or Invariant attribute and let the Aspekt Foundation take care of the rest.
 ```csharp
+    [Invariant(nameof(Foo.NeverNull), Contract.NotNull)]
     class Foo
     {
         [RequiresArgument("value", typeof(int), Contract.Comparison.GreaterThan, 5)]
@@ -18,10 +19,9 @@ Aspekt Contract usage is quite straightforward, simply dress methods with the Re
             return 3;
         }
 
-        [Invariant("NeverNull",typeof(string),Contract.Target.Property,Contract.Constraint.NotNull)]
-        public string IWillNeverReturnNull()
+        [NotNull(nameof(argument))]
+        void Close(string argument)
         {
-            return NeverNull;
         }
 
         public string NeverNull { get; set; }
@@ -35,11 +35,10 @@ You can also constrain the argument reference to either be null or not-null. Thi
 
 ### Invariant
 
-Invariant attribute lets you specify both comparison or constraints against _public_ fields or properties on a class. The check is done when entering and exiting the method. This is to ensure class invariants do not get violated.
+Invariant attribute lets you specify both comparison or constraints against fields or properties on a class. The check is done when entering and exiting the method. This is to ensure class invariants do not get violated.
 
-_Note: Invariants only apply to public fields & properties at the moment. Update pending..._
+Invariants are applied at a class level, allowing you to document rules about your class that can never be violated. A violation will result in a thrown exception.
+
 
 #### Notes
-1) Invariant attributes should live at the class level. So I am working on Aspekt Foundation to support class level attributes
-2) Invariant attributes should support non-public fields as well.
-3) Working on a Returns attribute, but this involves work in Aspekt Foundation
+1) Working on a Returns attribute, but this involves work in Aspekt Foundation

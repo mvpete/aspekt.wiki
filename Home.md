@@ -9,6 +9,6 @@ ASPeKT Contracts makes your implicit class and function contracts clear and conc
 You can find the latest release of ASPeKT and ASPeKT Contracts [here](https://www.nuget.org/packages?q=aspekt).
 
 # Usage 
-[ASPeKT Basic Usage](https://github.com/mvpete/aspekt/wiki/Aspekt-Basic-Usage)
+[Getting Started](https://github.com/mvpete/aspekt/wiki/Getting-Started)
 
 [ASPeKT Contracts Usage](https://github.com/mvpete/aspekt/wiki/Aspekt-Contracts-Usage)

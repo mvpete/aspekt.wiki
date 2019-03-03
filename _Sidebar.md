@@ -1,3 +1,3 @@
-Sidebar
+# Sidebar
 
 What goes here?

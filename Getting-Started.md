@@ -41,3 +41,7 @@ public class MyLoggableClass
 
 ````
 
+Now if you were to compile and run, you would see that calls to your MyLoggableClass.LogThisMethod were logged
+in the Console.
+
+# 

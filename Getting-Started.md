@@ -9,19 +9,19 @@ To take some first steps, let's solve the canonical Cross Cutting Concern [CCC],
 ```` csharp
 
 
-    public class ConsoleLoggedAttribute : public Aspekt.Aspect
-    {
-            public override void OnEntry(MethodArguments args)
-            {
-                   Console.WriteLine($"OnEntry - {args.FormattedName}");
-            }
+public class ConsoleLoggedAttribute : public Aspekt.Aspect
+{
+        public override void OnEntry(MethodArguments args)
+        {
+               Console.WriteLine($"OnEntry - {args.FormattedName}");
+        }
 
-            public override void OnExit(MethodArguments args)
-            {
-                   Console.WriteLine($"OnEntry - {args.FormattedName}");
-            }
+        public override void OnExit(MethodArguments args)
+        {
+               Console.WriteLine($"OnEntry - {args.FormattedName}");
+        }
 
-    }
+}
 
 ````
 
@@ -30,15 +30,14 @@ Then you can simply decorate any methods you wish to Log with the ConsoleLoggedA
 ```` csharp
 
 
-    public class MyLoggableClass 
-    {
-           [ConsoleLogged]
-           public void LogThisMethod(string value)
-           {
-                  Console.WriteLine($"You passed {value}");
-           }
-
-    }
+public class MyLoggableClass 
+{
+       [ConsoleLogged]
+       public void LogThisMethod(string value)
+       {
+              Console.WriteLine($"You passed {value}");
+       }
+}
 
 ````
 

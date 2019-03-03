@@ -10,4 +10,5 @@ You can find the latest release of ASPeKT and ASPeKT Contracts [here](https://ww
 
 # Usage 
 [ASPeKT Basic Usage](https://github.com/mvpete/aspekt/wiki/Aspekt-Basic-Usage)
+
 [ASPeKT Contracts Usage](https://github.com/mvpete/aspekt/wiki/Aspekt-Contracts-Usage)
